@@ -1,8 +1,8 @@
-# Formation MIC · Bases de données et SQL
+# Formation MIC · Bases de données
 
 **Mouhamed Moustapha Diouf · Tuteur 2MD**
 
-Ce parcours de tutorat non officiel permet de passer de la conception d’une base à l’écriture de requêtes sur un catalogue de bibliothèque. Les fiches contiennent des exercices et leurs corrigés. Essayez de résoudre les questions avant de consulter les réponses.
+Ce parcours de tutorat non officiel couvre deux séquences, les fondamentaux des bases de données et le modèle relationnel. Les fiches contiennent des exercices et leurs corrigés. Essayez de résoudre les questions avant de consulter les réponses.
 
 ## Parcours conseillé
 
@@ -10,8 +10,8 @@ Ce parcours de tutorat non officiel permet de passer de la conception d’une ba
 |---|---|---|
 | 01 | Comprendre une base et le rôle du SGBD | [Fondamentaux](01_Fondamentaux/) |
 | 02 | Construire et normaliser un modèle relationnel | [Modèle relationnel](02_Modele_relationnel/) |
-| 03 | Créer des tables et vérifier leurs contraintes | [Atelier DDL](03_SQL_DDL/README.md) |
-| 04 | Modifier et interroger les données | [Atelier DML](04_SQL_DML/README.md) · [Cours PDF](04_SQL_DML/SQL_Bibliotheque_MIC.pdf) |
+
+Les exemples de commandes SQL dans certaines fiches sont facultatifs. Le parcours MIC s’arrête à la séquence 02.
 
 ## Index des fiches
 
@@ -24,7 +24,7 @@ Ce parcours de tutorat non officiel permet de passer de la conception d’une ba
 5. [Cycle de vie et modélisation](01_Fondamentaux/05_Cycle_et_modelisation.pdf)
 6. [Schémas et langages SQL](01_Fondamentaux/06_Schemas_et_SQL.pdf)
 
-### Modele relationnel
+### Modèle relationnel
 
 1. [Introduction au modèle relationnel](02_Modele_relationnel/01_Introduction.pdf)
 2. [Concepts et clés](02_Modele_relationnel/02_Concepts_et_cles.pdf)
@@ -32,7 +32,3 @@ Ce parcours de tutorat non officiel permet de passer de la conception d’une ba
 4. [Décomposition et synthèse](02_Modele_relationnel/04_Decomposition_et_synthese.pdf)
 5. [Dépendances fonctionnelles](02_Modele_relationnel/05_Dependances_fonctionnelles.pdf)
 6. [Normalisation jusqu’à la 4FN](02_Modele_relationnel/06_Normalisation.pdf)
-
-## Environnement de travail
-
-Les ateliers 03 et 04 ciblent MySQL 8.4 et utilisent deux bases de test distinctes. Le mini-TP de la fiche 06 des fondamentaux est prévu pour SQLite. Les données sont fictives. Ce dépôt contient des ressources pédagogiques complémentaires et exclut les supports institutionnels originaux.
