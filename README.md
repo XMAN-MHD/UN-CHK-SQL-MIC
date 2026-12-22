@@ -32,3 +32,7 @@ Les exemples de commandes SQL dans certaines fiches sont facultatifs. Le parcour
 4. [Décomposition et synthèse](02_Modele_relationnel/04_Decomposition_et_synthese.pdf)
 5. [Dépendances fonctionnelles](02_Modele_relationnel/05_Dependances_fonctionnelles.pdf)
 6. [Normalisation jusqu’à la 4FN](02_Modele_relationnel/06_Normalisation.pdf)
+
+### Travaux dirigés
+
+- [Corrigé détaillé du TD 2 MIC — Algèbre relationnelle, dépendances fonctionnelles et normalisation](02_Modele_relationnel/BD-Correction-TD2-MIC.pdf)
